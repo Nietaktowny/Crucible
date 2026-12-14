@@ -1,5 +1,6 @@
-from crucible.models import Workflow, StepConfig, WorkflowRunConfig
 from crucible.errors import InvalidWorkflowPlan
+from crucible.models import StepConfig, Workflow, WorkflowRunConfig
+
 
 class WorkflowPreprocessor:
     """Validates and enriches a raw `Workflow` before compilation.

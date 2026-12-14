@@ -4,6 +4,7 @@ import polars as pl
 
 from crucible.io._base import IOManager
 
+
 class ExcelIOManager(IOManager):
     """IO manager used for working with Excel files.
     """

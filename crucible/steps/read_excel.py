@@ -3,12 +3,18 @@ from uuid import uuid4
 
 from pydantic import BaseModel, Field
 
-from crucible.io import ExcelIOManager
 from crucible.errors import MissingFileGuard
-from crucible.models import StepConfig, Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
+from crucible.io import ExcelIOManager
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepConfig,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 from crucible.schema import build_schema
 
-import polars as pl
 
 class ReadExcelConfig(BaseModel):
     """

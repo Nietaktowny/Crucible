@@ -6,7 +6,6 @@ from pydantic import BaseModel, Field
 
 from crucible.declarative.expressions import Expression
 
-
 ComparisonOperator = Literal[
     "=",
     "!=",

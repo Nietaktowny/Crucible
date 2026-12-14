@@ -6,7 +6,6 @@ from pydantic import BaseModel, Field
 
 from crucible.models import ColumnName
 
-
 ExpressionOperation = Literal[
     "add",
     "subtract",

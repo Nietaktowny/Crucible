@@ -3,12 +3,17 @@ from uuid import uuid4
 
 from pydantic import BaseModel, Field
 
-from crucible.io import CsvIOManager
-from crucible.models import StepConfig, Step, StepExecutionContext, FrameContext, StepGuardProtocol
 from crucible.errors import MissingFileGuard
+from crucible.io import CsvIOManager
+from crucible.models import (
+    FrameContext,
+    Step,
+    StepConfig,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 from crucible.schema import build_schema
 
-import polars as pl
 
 class ReadCsvConfig(BaseModel):
     """

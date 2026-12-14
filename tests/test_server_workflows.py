@@ -1,5 +1,5 @@
-import yaml
 import pytest
+import yaml
 from fastapi.testclient import TestClient
 
 from crucible.models import Workflow

@@ -1,12 +1,16 @@
 from typing import Literal
 
-from crucible.models import Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
-from crucible.errors import (
-    MissingColumnsGuard,
-    LazyFrameInstanceGuard
-)
 import polars as pl
 from pydantic import BaseModel, Field
+
+from crucible.errors import LazyFrameInstanceGuard, MissingColumnsGuard
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 
 POLARS_TYPES = {
     "string": pl.String,

@@ -79,3 +79,11 @@ show_missing = true
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["crucible*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+# Long lines are left to the formatter; enforcing E501 would fail on existing code.
+ignore = ["E501"]

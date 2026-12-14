@@ -1,24 +1,22 @@
 
-from typing import Any
 from collections.abc import Callable
-from dataclasses import dataclass
 from pathlib import Path
-
-import polars as pl
+from typing import Any
 
 from crucible.models import (
-    WorkflowRunResult,
-    WorkflowRunConfig,
     Workflow,
+    WorkflowRunConfig,
+    WorkflowRunResult,
 )
 from crucible.workflow import (
-    WorkflowExecutor,
+    StepsRegistry,
     WorkflowCompiler,
+    WorkflowExecutor,
     WorkflowLoader,
     WorkflowOptimizer,
     WorkflowPreprocessor,
-    StepsRegistry
 )
+
 
 class WorkflowRunner:
     """

@@ -1,11 +1,10 @@
 # src/crucible_server/schemas.py
 
-from pydantic import BaseModel, Field
 from typing import Any
 
-from crucible.models import (
-    Workflow
-)
+from pydantic import BaseModel, Field
+
+from crucible.models import Workflow
 
 
 class WorkflowSummary(BaseModel):

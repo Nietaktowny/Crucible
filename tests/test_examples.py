@@ -1,11 +1,10 @@
-from pathlib import Path
 import runpy
+from pathlib import Path
 
 import polars as pl
 
 from crucible.runner import WorkflowRunner
 from crucible_workspace.store import WorkflowStore
-
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 

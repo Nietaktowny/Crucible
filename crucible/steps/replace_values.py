@@ -1,12 +1,19 @@
 from typing import Any
 
 import polars as pl
-from pydantic import BaseModel, model_validator, Field
+from pydantic import BaseModel, Field, model_validator
 
-from crucible.errors.guards import LazyFrameInstanceGuard
-from crucible.models import Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
 from crucible.errors import MissingColumnsGuard
+from crucible.errors.guards import LazyFrameInstanceGuard
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 from crucible.schema import build_schema
+
 
 class ReplaceValuesConfig(BaseModel):
     """

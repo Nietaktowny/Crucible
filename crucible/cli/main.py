@@ -1,15 +1,14 @@
+import logging
 from argparse import ArgumentParser, Namespace
 from pathlib import Path
-import logging
 
-from rich.traceback import install
-from rich.logging import RichHandler
 from rich.console import Console
-from rich.table import Table
 from rich.json import JSON
+from rich.logging import RichHandler
+from rich.table import Table
+from rich.traceback import install
 
-from crucible.workflow.loader import WorkflowLoader
-from crucible.runner import run_workflow, WorkflowRunResult
+from crucible.runner import WorkflowRunResult, run_workflow
 from crucible.workflow.registry import StepsRegistry
 
 logger = logging.getLogger(__name__)
@@ -42,7 +41,7 @@ class CrucibleCli:
         run_parser.add_argument("--workflow", "-w", required=True, type=Path)
         run_parser.add_argument("--inspect", "-i", default=False, action='store_true')
 
-        available_parser = subparsers.add_parser(
+        subparsers.add_parser(
             "available-steps",
             help="List available registered step keys",
         )

@@ -11,7 +11,6 @@ frontend needing to hardcode per-step form logic.
 
 from typing import Any, Literal
 
-
 CrucibleType = Literal[
     "column-name",
     "file-path",

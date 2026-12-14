@@ -1,19 +1,10 @@
-from pathlib import Path
-from enum import StrEnum
 from datetime import datetime
+from enum import StrEnum
 from typing import Any
 
-from sqlalchemy.orm import (
-    DeclarativeBase,
-    Mapped,
-    mapped_column,
-    relationship
-)
-from sqlalchemy import (
-    String,
-    JSON,
-    Integer
-)
+from sqlalchemy import JSON
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+
 
 class RuntimeModelBase(DeclarativeBase):
     """Declarative base class shared by all `crucible_workspace` ORM models."""

@@ -1,9 +1,8 @@
-from pathlib import Path
 import json
-import yaml
 import logging
+from pathlib import Path
 
-from rich.pretty import Pretty
+import yaml
 
 from crucible.models import Workflow
 

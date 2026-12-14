@@ -3,8 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 
-from crucible_workspace import PreviewCache, CachedPreview
-
+from crucible_workspace import CachedPreview, PreviewCache
 
 RAW_WORKFLOW_TEXT = """
 steps:

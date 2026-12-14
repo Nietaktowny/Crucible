@@ -1,20 +1,19 @@
 import logging
-
-from crucible.models import (
-    Workflow,
-    StepExecutionPlan,
-    WorkflowExecutionPlan,
-    StepConfig,
-    MultiSourcesStepConfig,
-    WorkflowRunConfig
-)
-from crucible.models._workflow import StepConfig
-from crucible.workflow.registry import StepsRegistry
 from graphlib import TopologicalSorter
 from itertools import pairwise
 
-from rich.tree import Tree
 from rich.console import Console
+from rich.tree import Tree
+
+from crucible.models import (
+    MultiSourcesStepConfig,
+    StepConfig,
+    StepExecutionPlan,
+    Workflow,
+    WorkflowExecutionPlan,
+    WorkflowRunConfig,
+)
+from crucible.workflow.registry import StepsRegistry
 
 logger = logging.getLogger(__name__)
 class PlanBuilder:
@@ -242,5 +241,5 @@ class WorkflowCompiler:
 
     def print_execution_plan(self, plan: WorkflowExecutionPlan) -> None:
         if logger.isEnabledFor(logging.DEBUG):
-            logger.debug(f"Compiled execution plan:")
+            logger.debug("Compiled execution plan:")
             self._format_execution_plan(plan)

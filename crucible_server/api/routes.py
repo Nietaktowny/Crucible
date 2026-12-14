@@ -4,9 +4,9 @@
 
 from fastapi import APIRouter
 
+from crucible_server.api.data import router as data_router
 from crucible_server.api.runs import router as runs_router
 from crucible_server.api.workflows import router as workflows_router
-from crucible_server.api.data import router as data_router
 
 api_router = APIRouter(prefix="/api/v1")
 

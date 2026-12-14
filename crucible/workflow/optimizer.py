@@ -1,5 +1,5 @@
-from itertools import pairwise
 import logging
+from itertools import pairwise
 
 from crucible.models import WorkflowExecutionPlan, WorkflowRunConfig
 

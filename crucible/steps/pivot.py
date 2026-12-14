@@ -1,12 +1,18 @@
 
 from typing import Literal
 
-from crucible.models import Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
-from crucible.errors import MissingColumnsGuard, LazyFrameInstanceGuard
+from pydantic import BaseModel, Field
+
+from crucible.errors import LazyFrameInstanceGuard, MissingColumnsGuard
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 from crucible.schema import build_schema
 
-import polars as pl
-from pydantic import BaseModel, Field
 
 class PivotConfig(BaseModel):
     """Configuration for pivoting data from long to wide format."""

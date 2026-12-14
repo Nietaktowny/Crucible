@@ -1,17 +1,13 @@
 from sqlalchemy import Engine, create_engine, event, select
 from sqlalchemy.orm import Session
 
+from crucible.models import WorkflowErrorContext as ModelError
+from crucible.models import WorkflowRunResult as ModelResult
+from crucible.models import WorkflowRuntimeStatistics as ModelStatistics
+from crucible.models import WorkflowStatus as ModelStatus
 from crucible_workspace.paths import get_runtime_data_dir
-from crucible_workspace.runtime.models import (
-    _WorkflowRunResult as OrmResult,
-    RuntimeModelBase,
-)
-from crucible.models import (
-    WorkflowRunResult as ModelResult,
-    WorkflowRuntimeStatistics as ModelStatistics,
-    WorkflowErrorContext as ModelError,
-    WorkflowStatus as ModelStatus,
-)
+from crucible_workspace.runtime.models import RuntimeModelBase
+from crucible_workspace.runtime.models import _WorkflowRunResult as OrmResult
 
 
 class RuntimeDataStorage:

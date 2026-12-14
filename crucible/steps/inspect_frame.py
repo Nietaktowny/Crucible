@@ -1,8 +1,9 @@
 import polars as pl
 from pydantic import BaseModel
 
-from crucible.models import Step, FrameContext, StepGuardProtocol, StepExecutionContext
 from crucible.errors import LazyFrameInstanceGuard
+from crucible.models import FrameContext, Step, StepExecutionContext, StepGuardProtocol
+
 
 class InspectFrameConfig(BaseModel):
     """Configuration for collecting a preview and row count of the current frame."""

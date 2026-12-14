@@ -166,7 +166,7 @@ export class CrucibleClient {
       "name": workflowName,
       "content": serializeWorkflow(content)
     }
-    let result = await this.post("workflows", data);
+    const result = await this.post("workflows", data);
     return result as WorkflowFullConfig;
   }
 
@@ -174,7 +174,7 @@ export class CrucibleClient {
     const data = {
       "content": serializeWorkflow(content)
     }
-    let result = await this.put("workflows/" + workflowName, data);
+    const result = await this.put("workflows/" + workflowName, data);
     return result as WorkflowFullConfig;
   }
 

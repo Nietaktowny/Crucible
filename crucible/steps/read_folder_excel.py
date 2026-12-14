@@ -3,10 +3,17 @@ from pathlib import Path
 import polars as pl
 from pydantic import BaseModel, Field
 
-from crucible.io import ExcelIOManager
-from crucible.models import StepConfig, Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
 from crucible.errors import MissingFileGuard
+from crucible.io import ExcelIOManager
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 from crucible.schema import build_schema
+
 
 class ReadFolderExcelConfig(BaseModel):
     """
@@ -113,7 +120,7 @@ class ReadFolderExcelStep(Step):
             try:
                 io_manager = ExcelIOManager(file, self.config.sheet)
                 frame = io_manager.read(columns=self.config.columns)
-            except Exception as e:
+            except Exception:
                 continue
 
             if self.config.add_source_file:

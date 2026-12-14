@@ -3,9 +3,9 @@ from pathlib import Path
 import pytest
 from fastapi.testclient import TestClient
 
+from crucible.models import WorkflowErrorContext
 from crucible_server.app import create_app
 from crucible_server.dependencies import get_run_service, get_workflow_service
-from crucible.models import WorkflowErrorContext
 from crucible_server.errors import WorkflowNotFoundError, WorkflowRunError
 from crucible_server.schemas import WorkflowRunResponse
 

@@ -1,5 +1,4 @@
 from crucible import run_workflow
-
 from crucible_server.errors import WorkflowRunError
 from crucible_server.schemas import WorkflowRunResponse
 from crucible_server.services.workflows import WorkflowService

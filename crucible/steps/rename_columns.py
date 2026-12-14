@@ -1,8 +1,14 @@
-import polars as pl
 from pydantic import BaseModel
 
-from crucible.models import Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
-from crucible.errors import MissingColumnsGuard, LazyFrameInstanceGuard
+from crucible.errors import LazyFrameInstanceGuard, MissingColumnsGuard
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
+
 
 class RenameColumnsConfig(BaseModel):
     """

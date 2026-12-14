@@ -1,5 +1,5 @@
-import pytest
 import polars as pl
+import pytest
 from pydantic import ValidationError
 
 from crucible.declarative.conditions import ConditionBuilder

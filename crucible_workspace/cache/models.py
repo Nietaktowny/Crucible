@@ -1,5 +1,6 @@
+from datetime import UTC, datetime
 from typing import Any
-from datetime import datetime, UTC
+
 from pydantic import BaseModel, Field
 
 

@@ -1,8 +1,8 @@
-import uvicorn
 import logging
 
-from rich.traceback import install
+import uvicorn
 from rich.logging import RichHandler
+from rich.traceback import install
 
 logger = logging.getLogger(__name__)
 

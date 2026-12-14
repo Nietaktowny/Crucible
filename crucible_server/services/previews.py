@@ -5,11 +5,12 @@ from typing import NoReturn
 import polars as pl
 
 from crucible.models import FrameContext
-
 from crucible.workflow.evaluation import EvaluationError, WorkflowEvaluator
 from crucible_server.schemas import (
-    FilterValuesRequest, FilterValuesResponse,
-    WorkflowPreviewRequest, WorkflowPreviewResponse,
+    FilterValuesRequest,
+    FilterValuesResponse,
+    WorkflowPreviewRequest,
+    WorkflowPreviewResponse,
 )
 from crucible_server.services.workflows import WorkflowService
 

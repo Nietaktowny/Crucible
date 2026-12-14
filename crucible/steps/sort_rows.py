@@ -1,11 +1,18 @@
 from typing import Literal
 
-import polars as pl
 from pydantic import BaseModel, Field
 
-from crucible.models import Step, StepExecutionContext, FrameContext, StepGuardProtocol, ColumnName
-from crucible.errors import MissingColumnsGuard, LazyFrameInstanceGuard
+from crucible.errors import LazyFrameInstanceGuard, MissingColumnsGuard
+from crucible.models import (
+    ColumnName,
+    FrameContext,
+    Step,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 from crucible.schema import build_schema
+
+
 class SortColumnConfig(BaseModel):
     """Single sort key: a column name paired with a sort direction."""
 

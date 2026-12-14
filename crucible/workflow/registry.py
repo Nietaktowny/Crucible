@@ -1,14 +1,9 @@
+import inspect
 import logging
 from typing import Any
-import inspect
 
 import crucible.steps as steps
-from crucible.models import (
-    StepConfig,
-    StepProtocol,
-    Step
-)
-
+from crucible.models import Step, StepConfig, StepProtocol
 
 logger = logging.getLogger(__name__)
 

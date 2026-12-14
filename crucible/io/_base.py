@@ -3,6 +3,7 @@ from typing import Protocol
 
 import polars as pl
 
+
 class IOManager(ABC):
     """Base class for IO managers.
     

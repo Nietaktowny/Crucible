@@ -2,8 +2,8 @@
 
 from typing import Any
 
-import pytest
 import polars as pl
+import pytest
 from pydantic import BaseModel, Field
 
 from crucible.models import Step, StepConfig, StepExecutionContext

@@ -10,7 +10,12 @@ schema. See `crucible.workflow` for the loader/compiler/executor pipeline
 and `crucible.steps` for the built-in step implementations.
 """
 
-from crucible.runner import WorkflowRunner, WorkflowRunResult, run_workflow, get_steps_schema
+from crucible.runner import (
+    WorkflowRunner,
+    WorkflowRunResult,
+    get_steps_schema,
+    run_workflow,
+)
 
 __all__ = [
     "WorkflowRunner",

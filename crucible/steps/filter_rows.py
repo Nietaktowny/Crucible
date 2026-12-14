@@ -1,9 +1,9 @@
-import polars as pl
 from pydantic import BaseModel
 
 from crucible.declarative import Condition, ConditionBuilder
-from crucible.models import Step, StepExecutionContext, FrameContext, StepGuardProtocol
 from crucible.errors import LazyFrameInstanceGuard
+from crucible.models import FrameContext, Step, StepExecutionContext, StepGuardProtocol
+
 
 class FilterRowsConfig(BaseModel):
     """

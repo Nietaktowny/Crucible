@@ -7,8 +7,8 @@ compiled plan, and `WorkflowExecutor` runs it. `StepsRegistry` maps step
 `key`s to their implementation classes, used by the compiler.
 """
 
-from crucible.workflow.executor import WorkflowExecutor
 from crucible.workflow.compiler import WorkflowCompiler
+from crucible.workflow.executor import WorkflowExecutor
 from crucible.workflow.loader import WorkflowLoader
 from crucible.workflow.optimizer import WorkflowOptimizer
 from crucible.workflow.preprocessor import WorkflowPreprocessor

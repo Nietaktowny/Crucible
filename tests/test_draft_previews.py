@@ -5,10 +5,10 @@ import polars as pl
 import pytest
 
 from crucible import run_workflow
+from crucible.declarative.expressions import ExpressionBuilder, ValueExpression
 from crucible.models import FrameContext, StepConfig, StepExecutionContext, Workflow
 from crucible.steps.concat import ConcatStep
 from crucible.steps.join import JoinStep
-from crucible.declarative.expressions import ExpressionBuilder, ValueExpression
 from crucible.workflow.evaluation import EvaluationError
 from crucible_server.schemas import FilterValuesRequest, WorkflowPreviewRequest
 from crucible_server.services.previews import WorkflowPreviewService

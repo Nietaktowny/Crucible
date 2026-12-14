@@ -2,11 +2,16 @@ from pathlib import Path
 
 from pydantic import BaseModel
 
-from crucible.io import ExcelIOManager
-from crucible.models import StepConfig, Step, StepExecutionContext, FrameContext, StepGuardProtocol
 from crucible.errors import LazyFrameInstanceGuard
+from crucible.io import ExcelIOManager
+from crucible.models import (
+    FrameContext,
+    Step,
+    StepConfig,
+    StepExecutionContext,
+    StepGuardProtocol,
+)
 
-import polars as pl
 
 class WriteExcelConfig(BaseModel):
     """

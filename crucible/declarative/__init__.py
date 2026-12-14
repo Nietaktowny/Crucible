@@ -5,14 +5,6 @@ used inside step parameters (e.g. `filter_rows`'s `condition`,
 compile these models into Polars expressions at step-execution time.
 """
 
-from crucible.declarative.expressions import (
-    ColumnExpression,
-    Expression,
-    ExpressionBuilder,
-    ExpressionOperation,
-    OperationExpression,
-    ValueExpression,
-)
 from crucible.declarative.conditions import (
     AndCondition,
     ComparisonCondition,
@@ -21,6 +13,14 @@ from crucible.declarative.conditions import (
     ConditionBuilder,
     NotCondition,
     OrCondition,
+)
+from crucible.declarative.expressions import (
+    ColumnExpression,
+    Expression,
+    ExpressionBuilder,
+    ExpressionOperation,
+    OperationExpression,
+    ValueExpression,
 )
 
 __all__ = [

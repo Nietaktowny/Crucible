@@ -2,7 +2,7 @@ import polars as pl
 import pytest
 from fastapi.testclient import TestClient
 
-from crucible.models import Workflow, StepConfig
+from crucible.models import StepConfig, Workflow
 from crucible_server.app import create_app
 from crucible_server.dependencies import get_workflow_service
 from crucible_server.services.workflows import WorkflowService

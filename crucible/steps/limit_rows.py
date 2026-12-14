@@ -1,11 +1,11 @@
 from typing import Literal
 
-from crucible.models import Step, FrameContext, StepGuardProtocol
-import polars as pl
 from pydantic import BaseModel, Field
 
-from crucible.models import StepExecutionContext
+from crucible.models import FrameContext, Step, StepExecutionContext, StepGuardProtocol
 from crucible.schema import build_schema
+
+
 class LimitRowsConfig(BaseModel):
     """Configuration for [`LimitRowsStep`][crucible.steps.limit_rows.LimitRowsStep]."""
 

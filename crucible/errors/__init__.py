@@ -11,14 +11,13 @@ deep inside a step's `execute()`.
 from crucible.errors._errors import (
     ColumnNotFoundError,
     ColumnTypeMismatchError,
-    InvalidWorkflowPlan
+    InvalidWorkflowPlan,
 )
-
 from crucible.errors.guards import (
     ColumnsTypeGuard,
+    LazyFrameInstanceGuard,
     MissingColumnsGuard,
     MissingFileGuard,
-    LazyFrameInstanceGuard
 )
 
 __all__ = [
