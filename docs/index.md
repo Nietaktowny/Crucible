@@ -34,6 +34,24 @@ steps:
       path: sales_by_country.csv
 ```
 
+## Screenshots
+
+**Workflow editor** — build a pipeline step by step and preview the data after each step.
+
+![Workflow editor](assets/screenshot-workflow-edit.png)
+
+**Workflows** — browse and manage saved workflows.
+
+![Workflows list](assets/screenshot-workflows.png)
+
+**Runs** — inspect the history and results of previous runs.
+
+![Run history](assets/screenshot-runs.png)
+
+**Home**
+
+![Home page](assets/screenshot-home.png)
+
 ## How it fits together
 
 ```mermaid

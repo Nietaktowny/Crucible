@@ -27,6 +27,24 @@ steps:
       path: sales_by_country.csv
 ```
 
+## Screenshots
+
+**Workflow editor** — build a pipeline step by step and preview the data after each step.
+
+![Workflow editor](docs/assets/screenshot-workflow-edit.png)
+
+**Workflows** — browse and manage saved workflows.
+
+![Workflows list](docs/assets/screenshot-workflows.png)
+
+**Runs** — inspect the history and results of previous runs.
+
+![Run history](docs/assets/screenshot-runs.png)
+
+**Home**
+
+![Home page](docs/assets/screenshot-home.png)
+
 ## Quick start
 
 The fastest way to try Crucible is with Docker — no local Python or Node
