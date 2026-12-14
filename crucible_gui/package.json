@@ -5,8 +5,10 @@
   "type": "module",
   "scripts": {
     "dev:backend": "cd .. && python -m uvicorn crucible_server.app:create_app --factory --reload --host 127.0.0.1 --port 8000",
+    "dev:uv_backend": "cd .. && uv run uvicorn crucible_server.app:create_app --factory --reload --host 127.0.0.1 --port 8000",
     "dev": "vite",
     "dev:full": "concurrently --kill-others-on-fail -n backend,frontend -c blue,green \"npm run dev:backend\" \"npm run dev\"",
+    "dev:uv_full": "concurrently --kill-others-on-fail -n uv_backend,frontend -c blue,green \"npm run dev:uv_backend\" \"npm run dev\"",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
